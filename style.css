@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+    
+}
+
+button {
+
+    height: 60px;
+    border-radius: 100px;
+    width: 200px;
+    font-size: 20px;
+    border: none;
+    font-family: "Chewy", system-ui;
+    
+
+}
+
+button:hover{
+    background-color: rgba(255, 255, 255, 0.527);
+    transition: 400ms;
+
+}
+
+p{
+    font-size: 50px;
+    font-family: "Chewy", system-ui;
+}
+
+.container {
+    margin: auto;
+    width: 70vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    height: 100vh;
+    border: none;
+}
